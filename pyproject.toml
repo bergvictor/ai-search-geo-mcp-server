@@ -1,0 +1,48 @@
+[build-system]
+requires = ["hatchling>=1.25.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ai-search-geo-mcp-server"
+version = "0.1.0"
+description = "Standalone MIT MCP server for auditing AI search (GEO) readiness: robots.txt AI crawlers, llms.txt, sitemaps, and Schema.org JSON-LD."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+authors = [{ name = "Victor Berg" }]
+keywords = [
+  "mcp",
+  "mcp-server",
+  "model-context-protocol",
+  "geo",
+  "seo",
+  "llms-txt",
+  "robots-txt",
+  "ai-search",
+  "ai-agents",
+  "claude-desktop",
+  "cursor",
+  "python",
+]
+dependencies = [
+  "mcp>=2.0.0,<3",
+  "httpx>=0.27.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.urls]
+Homepage = "https://vimplement-tools.pages.dev/ai-search-checker/"
+Repository = "https://github.com/bergvictor/ai-search-geo-mcp-server"
+Issues = "https://github.com/bergvictor/ai-search-geo-mcp-server/issues"
+
+[project.scripts]
+ai-search-geo-mcp = "ai_search_geo_mcp.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/ai_search_geo_mcp"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

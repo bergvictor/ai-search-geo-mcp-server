@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.bergvictor/ai-search-geo-mcp-server",
+  "title": "AI Search & GEO MCP Server",
+  "description": "Audit AI search readiness: robots.txt AI crawlers, llms.txt, sitemaps, and JSON-LD. No API keys.",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/bergvictor/ai-search-geo-mcp-server",
+    "source": "github",
+    "id": "PENDING"
+  },
+  "packages": [
+    {
+      "registryType": "oci",
+      "identifier": "ghcr.io/bergvictor/ai-search-geo-mcp-server:0.1.0",
+      "runtimeHint": "docker",
+      "transport": {
+        "type": "stdio"
+      }
+    }
+  ]
+}
