@@ -3,6 +3,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.bergvictor%2Fai--search--geo--mcp--server-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=ai-search-geo-mcp-server)
 [![CI](https://github.com/bergvictor/ai-search-geo-mcp-server/actions/workflows/ci.yml/badge.svg)](https://github.com/bergvictor/ai-search-geo-mcp-server/actions/workflows/ci.yml)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bergvictor-ai-search-geo-mcp-server-6c80e284/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bergvictor-ai-search-geo-mcp-server-6c80e284)
+
 
 Standalone, MIT-licensed Model Context Protocol (MCP) server for auditing AI search and Generative Engine Optimization (GEO) readiness over `stdio`. No API keys, OAuth tokens, or accounts are required.
 
