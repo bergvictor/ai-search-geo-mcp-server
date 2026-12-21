@@ -122,11 +122,13 @@ python -m venv .venv
 .venv/bin/pytest -v
 ```
 
-## Related
+## Related Tools & Guides
 
 - Live browser checker: [vimplement-tools.pages.dev/ai-search-checker](https://vimplement-tools.pages.dev/ai-search-checker/)
+- Free `/llms.txt` & `robots.txt` generator: [vimplement-tools.pages.dev/guides/llms-txt-generator](https://vimplement-tools.pages.dev/guides/llms-txt-generator/)
+- Guide — AI Search (GEO) & `/llms.txt` technical audit checklist (2026): [vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026](https://vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026/)
 - Hosted Apify API (bulk domain audits, scheduling, webhooks, datasets): [apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor)
-- Done-for-you 48h setup ($299): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
+- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=b2b](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
