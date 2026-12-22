@@ -37,6 +37,17 @@ In `check_robots_ai_crawlers`, `partially_blocked` means root `/` is allowed whi
 | Canonical URL | 5 | `<link rel="canonical">` present |
 | **Total** | **100** | |
 
+## Local `stdio` vs Hosted Cloud (Apify PPE) vs `$299` Turnkey Setup
+
+Use this free MIT server for interactive single-domain and small-batch (`<=10` domains) GEO audits in Claude or Cursor. When you need bulk agency audits across hundreds of prospect or client domains, unattended cron schedules, stateful `onlyNew` / score-regression alerting, bulk CSV/JSON exports, or Slack/Teams/CRM/n8n webhook alerts:
+
+| Option | Pricing | What You Get |
+| --- | --- | --- |
+| **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive `robots.txt` (12 AI bots), `/llms.txt`, `/sitemap.xml` & Schema.org audits (`<=10` domains/call) inside Claude Desktop or Cursor |
+| **Hosted Apify PPE Actor** | `$5 / 1,000` domains (`$5/mo` free Apify credit, `$0` idle) | [AI Search (GEO) & `llms.txt` Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — bulk concurrent domain audits (`$0` for unreachable sites), cron schedules, CSV/JSON datasets & webhooks |
+| **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live AI Search (GEO) Checker](https://vimplement-tools.pages.dev/ai-search-checker/) · [Guide: AI Search (GEO) & `/llms.txt` Audit Checklist (2026)](https://vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026/) · [n8n Workflow #04](https://vimplement-tools.pages.dev/n8n-templates/) |
+| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire recurring client GEO audit & `robots.txt`/`llms.txt` alerts into Slack, Teams, HubSpot, Clay, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=geo) |
+
 ## Installation
 
 Run directly with `uvx`:
@@ -124,11 +135,8 @@ python -m venv .venv
 
 ## Related Tools & Guides
 
-- Live browser checker: [vimplement-tools.pages.dev/ai-search-checker](https://vimplement-tools.pages.dev/ai-search-checker/)
 - Free `/llms.txt` & `robots.txt` generator: [vimplement-tools.pages.dev/guides/llms-txt-generator](https://vimplement-tools.pages.dev/guides/llms-txt-generator/)
-- Guide — AI Search (GEO) & `/llms.txt` technical audit checklist (2026): [vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026](https://vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026/)
-- Hosted Apify API (bulk domain audits, scheduling, webhooks, datasets): [apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor)
-- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup/?preset=b2b](https://vimplement-tools.pages.dev/dfy-setup/?preset=b2b)
+- B2B Lead Enrichment & RAG API suite overview: [vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
