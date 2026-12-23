@@ -44,9 +44,22 @@ Use this free MIT server for interactive single-domain and small-batch (`<=10` d
 | Option | Pricing | What You Get |
 | --- | --- | --- |
 | **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive `robots.txt` (12 AI bots), `/llms.txt`, `/sitemap.xml` & Schema.org audits (`<=10` domains/call) inside Claude Desktop or Cursor |
+| **Zero-Install Remote MCP & x402 Catalog (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) (12 companion live tools across SEC EDGAR, CISA KEV, OFAC, GovCon, ATS Jobs, Markets, Shopify & Brreg) · [x402 Catalog & Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
 | **Hosted Apify PPE Actor** | `$5 / 1,000` domains (`$5/mo` free Apify credit, `$0` idle) | [AI Search (GEO) & `llms.txt` Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — bulk concurrent domain audits (`$0` for unreachable sites), cron schedules, CSV/JSON datasets & webhooks |
 | **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live AI Search (GEO) Checker](https://vimplement-tools.pages.dev/ai-search-checker/) · [Guide: AI Search (GEO) & `/llms.txt` Audit Checklist (2026)](https://vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026/) · [n8n Workflow #04](https://vimplement-tools.pages.dev/n8n-templates/) |
 | **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire recurring client GEO audit & `robots.txt`/`llms.txt` alerts into Slack, Teams, HubSpot, Clay, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=geo) |
+
+### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+
+Alongside the hosted AI Search (GEO) Apify Actor above, you can connect directly to the zero-install Streamable HTTP MCP server (12 companion live data tools, zero API key required):
+
+```bash
+claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
+```
+
+Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
+
+Browse the 12 pay-per-call Base Mainnet USDC (`eip155:8453`, `$0.005–$0.01/call`, zero API keys) companion endpoints at [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
