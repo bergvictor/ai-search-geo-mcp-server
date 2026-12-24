@@ -37,21 +37,21 @@ In `check_robots_ai_crawlers`, `partially_blocked` means root `/` is allowed whi
 | Canonical URL | 5 | `<link rel="canonical">` present |
 | **Total** | **100** | |
 
-## Local `stdio` vs Hosted Cloud (Apify PPE) vs `$299` Turnkey Setup
+## Local `stdio` vs Hosted Remote MCP, x402, Apify & Automation Packages
 
 Use this free MIT server for interactive single-domain and small-batch (`<=10` domains) GEO audits in Claude or Cursor. When you need bulk agency audits across hundreds of prospect or client domains, unattended cron schedules, stateful `onlyNew` / score-regression alerting, bulk CSV/JSON exports, or Slack/Teams/CRM/n8n webhook alerts:
 
 | Option | Pricing | What You Get |
 | --- | --- | --- |
 | **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive `robots.txt` (12 AI bots), `/llms.txt`, `/sitemap.xml` & Schema.org audits (`<=10` domains/call) inside Claude Desktop or Cursor |
-| **Zero-Install Remote MCP & x402 Catalog (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) (12 companion live tools across SEC EDGAR, CISA KEV, OFAC, GovCon, ATS Jobs, Markets, Shopify & Brreg) · [x402 Catalog & Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
-| **Hosted Apify PPE Actor** | `$5 / 1,000` domains (`$5/mo` free Apify credit, `$0` idle) | [AI Search (GEO) & `llms.txt` Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — bulk concurrent domain audits (`$0` for unreachable sites), cron schedules, CSV/JSON datasets & webhooks |
+| **Zero-Auth Instant Remote MCP & x402 Catalog (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | **15 live hosted tools** (Healthy on Glama & Official MCP Registry `v1.24.0`) at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) ([Quickstart](https://vimplement-tools.pages.dev/mcp-server/)) covering SEC EDGAR, Federal Register, OpenFDA, CISA KEV, OFAC, SAM.gov, EU TED, ATS Jobs, Markets, Shopify & Brreg · **15 x402 endpoints** (OpenAPI 3.0.3): [x402 Docs](https://vimplement-tools.pages.dev/x402/) · [OpenAPI 3.0.3](https://vimplement-tools.pages.dev/api/x402/openapi.json) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
+| **Hosted Apify PPE Actor** | `$2 / 1,000` domains (Gold `$1.20/1k` · `$0.00005` start · `$5/mo` free credit, `$0` idle) | [AI Search (GEO) & `llms.txt` Readiness Auditor](https://apify.com/vimplement/ai-search-geo-llms-txt-readiness-auditor) — bulk concurrent domain audits (`$0` for unreachable sites), cron schedules, CSV/JSON datasets & webhooks |
 | **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live AI Search (GEO) Checker](https://vimplement-tools.pages.dev/ai-search-checker/) · [Guide: AI Search (GEO) & `/llms.txt` Audit Checklist (2026)](https://vimplement-tools.pages.dev/guides/ai-search-geo-llms-txt-audit-checklist-2026/) · [n8n Workflow #04](https://vimplement-tools.pages.dev/n8n-templates/) |
-| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire recurring client GEO audit & `robots.txt`/`llms.txt` alerts into Slack, Teams, HubSpot, Clay, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=geo) |
+| **Done-For-You 48-Hour Automation Packages** | `$499–$1,499` fixed (`$299` single-pipeline starter, `$0` retainer) | [Done-For-You 48-Hour n8n / Slack / CRM Automation Packages](https://vimplement-tools.pages.dev/automation-packages/) · [GEO quick setup (`$299`) into Slack, Teams, HubSpot, Clay, Sheets, or n8n](https://vimplement-tools.pages.dev/dfy-setup/?preset=geo) |
 
-### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+### Zero-Auth Instant Remote MCP (`15` Live Tools) & x402 Base USDC Pay-Per-Call
 
-Alongside the hosted AI Search (GEO) Apify Actor above, you can connect directly to the zero-install Streamable HTTP MCP server (12 companion live data tools, zero API key required):
+Alongside the hosted AI Search (GEO) Apify Actor above, you can connect directly to our hosted **15-tool Streamable HTTP Remote MCP** (Healthy on Glama & Official MCP Registry `v1.24.0`, zero API key required — see [MCP Server Quickstart](https://vimplement-tools.pages.dev/mcp-server/)):
 
 ```bash
 claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
@@ -59,7 +59,7 @@ claude mcp add --transport http vimplement-live https://vimplement-tools.pages.d
 
 Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
 
-Browse the 12 pay-per-call Base Mainnet USDC (`eip155:8453`, `$0.005–$0.01/call`, zero API keys) companion endpoints at [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
+Browse all **15 pay-per-call Base Mainnet USDC** (`eip155:8453`, `$0.005–$0.01/call`, zero API keys) companion endpoints at [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/), [OpenAPI 3.0.3 Spec](https://vimplement-tools.pages.dev/api/x402/openapi.json), and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
@@ -150,7 +150,8 @@ python -m venv .venv
 
 - Free `/llms.txt` & `robots.txt` generator: [vimplement-tools.pages.dev/guides/llms-txt-generator](https://vimplement-tools.pages.dev/guides/llms-txt-generator/)
 - B2B Lead Enrichment & RAG API suite overview: [vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/)
-- Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
+- Done-For-You 48-Hour n8n / Slack / CRM Automation Packages (`$499–$1,499`): [vimplement-tools.pages.dev/automation-packages](https://vimplement-tools.pages.dev/automation-packages/)
+- Zero-Auth 15-tool Remote MCP Quickstart & 22-tool hosted MCP toolkit (`v1.24.0` on Official MCP Registry & Glama): [vimplement-tools.pages.dev/mcp-server](https://vimplement-tools.pages.dev/mcp-server/) · [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
 
